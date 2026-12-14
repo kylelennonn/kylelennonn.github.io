@@ -107,7 +107,7 @@ function showVideo() {
         <h2 class="title_text">Watch the video in full to start the quiz</h2>
 
         <video id="video1" width="100%" controls>
-            <source src="img/chapter9-1.mp4">
+            <source src="img/chapter9-1.MP4">
         </video>
     `;
 
